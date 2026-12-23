@@ -1,0 +1,37 @@
+# =============================================================================
+# PharmaIntel - Python Dependencies
+# Stable, mutually compatible package versions for Python 3.11+
+# =============================================================================
+
+# Core Data Processing & Numerical Computing
+numpy>=1.26.4,<3.0
+pandas>=2.2.2,<3.0
+
+# Database & ORM
+SQLAlchemy>=2.0.30,<3.0
+psycopg2-binary>=2.9.9,<3.0
+python-dotenv>=1.0.1,<2.0
+
+# Interactive Web Dashboard
+streamlit>=1.38.0,<2.0
+
+# Visualization
+plotly>=5.22.0,<7.0
+matplotlib>=3.9.0,<4.0
+seaborn>=0.13.2,<1.0
+
+# Statistics, Machine Learning & Time-Series Forecasting
+scipy>=1.13.0,<2.0
+scikit-learn>=1.5.0,<2.0
+statsmodels>=0.14.2,<1.0
+
+# Excel & PDF Reporting
+openpyxl>=3.1.2,<4.0
+reportlab>=4.2.0,<5.0
+
+# Notebooks & Exploratory Data Analysis
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Testing
+pytest>=8.2.0,<10.0

@@ -1,0 +1,14 @@
+{
+  "weekday_mean_rev": 217713.33,
+  "weekend_mean_rev": 219032.85,
+  "h1_welch_p": 0.5141,
+  "h1_mwu_p": 0.867061,
+  "h2_kruskal_h": 707.2,
+  "h2_kruskal_p": 1.96295e-146,
+  "h3_disc_mean_qty": 1.5446,
+  "h3_nodisc_mean_qty": 1.5482,
+  "h3_mwu_p": 0.165936,
+  "h4_slope_inr_per_day": 3.37,
+  "h4_r2": 0.00148,
+  "h4_p": 0.298629
+}

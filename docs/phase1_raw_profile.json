@@ -1,0 +1,700 @@
+{
+  "generated_at_utc": "2026-12-22T17:42:45.286087+00:00",
+  "source_directory": "C:\\Users\\jayt0\\Desktop\\dataa\\data\\raw\\medstock",
+  "file_count": 7,
+  "total_rows_across_files": 1138731,
+  "tables": {
+    "batches": {
+      "file_name": "batches.csv",
+      "file_size_bytes": 1963024,
+      "sha256": "a00908c5f361417d27d39ebd92aaf9ddf1f77b0784289b1a60c637d5844998e8",
+      "row_count": 35477,
+      "column_count": 7,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "batch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 35477,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "BAT000001",
+            "BAT000002",
+            "BAT000003"
+          ]
+        },
+        {
+          "name": "medicine_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 500,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "MED001",
+            "MED002",
+            "MED003"
+          ]
+        },
+        {
+          "name": "supplier_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 30,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "SUP030",
+            "SUP008",
+            "SUP016"
+          ]
+        },
+        {
+          "name": "manufacture_date",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1749,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2022-06-17",
+            "2024-05-07",
+            "2024-06-28"
+          ],
+          "date_min": "2022-01-21T00:00:00",
+          "date_max": "2026-12-15T00:00:00",
+          "invalid_date_count": 0
+        },
+        {
+          "name": "expiry_date",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1759,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2025-06-17",
+            "2027-05-07",
+            "2026-06-28"
+          ],
+          "date_min": "2025-01-21T00:00:00",
+          "date_max": "2029-12-15T00:00:00",
+          "invalid_date_count": 0
+        },
+        {
+          "name": "initial_quantity",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 404,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "489",
+            "78",
+            "82"
+          ],
+          "min": 14.0,
+          "max": 3491.0,
+          "mean": 45.9854,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "purchase_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14586,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "20.93",
+            "32.9",
+            "65.55"
+          ],
+          "min": 4.66,
+          "max": 406.02,
+          "mean": 75.9625,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      ]
+    },
+    "branches": {
+      "file_name": "branches.csv",
+      "file_size_bytes": 212,
+      "sha256": "86b3a16b7c4133ec9e95feced758f67c4c7cd2f06ac1e685ee99843462579641",
+      "row_count": 5,
+      "column_count": 4,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "branch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "BR001",
+            "BR002",
+            "BR003"
+          ]
+        },
+        {
+          "name": "branch_name",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "MedStock Central",
+            "MedStock West",
+            "MedStock North"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "Mumbai",
+            "Mumbai",
+            "Mumbai"
+          ]
+        },
+        {
+          "name": "area",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "Andheri",
+            "Bandra",
+            "Borivali"
+          ]
+        }
+      ]
+    },
+    "categories": {
+      "file_name": "categories.csv",
+      "file_size_bytes": 228,
+      "sha256": "f30bebb1c3db7fdb41ab52d0509cd0a9e5d77bd45ea1e221c58b29fcc4996bc9",
+      "row_count": 10,
+      "column_count": 2,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "category_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "CAT001",
+            "CAT002",
+            "CAT003"
+          ]
+        },
+        {
+          "name": "category_name",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "Analgesics",
+            "Antibiotics",
+            "Antipyretics"
+          ]
+        }
+      ]
+    },
+    "medicines": {
+      "file_name": "medicines.csv",
+      "file_size_bytes": 47525,
+      "sha256": "bb5ca8b12ad3338cda7df3835ee675e97b2ddba0b8bedcb76d4579b50e597030",
+      "row_count": 500,
+      "column_count": 8,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "medicine_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 500,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "MED001",
+            "MED002",
+            "MED003"
+          ]
+        },
+        {
+          "name": "medicine_name",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 500,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "Paracetamol 500mg",
+            "Diclofenac 50mg",
+            "Amoxicillin 500mg"
+          ]
+        },
+        {
+          "name": "category_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "CAT001",
+            "CAT001",
+            "CAT002"
+          ]
+        },
+        {
+          "name": "manufacturer",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 26,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "MedNova Labs",
+            "PharmaCore India",
+            "HealthAxis Pharma"
+          ]
+        },
+        {
+          "name": "dosage_form",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 11,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "Tablet",
+            "Tablet",
+            "Capsule"
+          ]
+        },
+        {
+          "name": "strength",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 47,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "500mg",
+            "50mg",
+            "500mg"
+          ]
+        },
+        {
+          "name": "base_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 483,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "25.0",
+            "42.0",
+            "92.0"
+          ],
+          "min": 7.21,
+          "max": 481.85,
+          "mean": 105.395,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "demand_profile",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "HIGH",
+            "MEDIUM",
+            "MEDIUM"
+          ]
+        }
+      ]
+    },
+    "purchases": {
+      "file_name": "purchases.csv",
+      "file_size_bytes": 5381125,
+      "sha256": "e0edec8e34c0979d25581b2804139974a1318de78d2c48a45fec13c9c68ba599",
+      "row_count": 80363,
+      "column_count": 9,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "purchase_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 80363,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "PUR000001",
+            "PUR000002",
+            "PUR000003"
+          ]
+        },
+        {
+          "name": "purchase_date",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 728,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2025-01-01",
+            "2025-01-01",
+            "2025-01-01"
+          ],
+          "date_min": "2025-01-01T00:00:00",
+          "date_max": "2026-12-31T00:00:00",
+          "invalid_date_count": 0
+        },
+        {
+          "name": "branch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "BR001",
+            "BR002",
+            "BR003"
+          ]
+        },
+        {
+          "name": "supplier_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 30,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "SUP030",
+            "SUP030",
+            "SUP030"
+          ]
+        },
+        {
+          "name": "medicine_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 500,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "MED001",
+            "MED001",
+            "MED001"
+          ]
+        },
+        {
+          "name": "batch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 35477,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "BAT000001",
+            "BAT000001",
+            "BAT000001"
+          ]
+        },
+        {
+          "name": "quantity",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 255,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "106",
+            "80",
+            "114"
+          ],
+          "min": 1.0,
+          "max": 765.0,
+          "mean": 20.3007,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "unit_purchase_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14586,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "20.93",
+            "20.93",
+            "20.93"
+          ],
+          "min": 4.66,
+          "max": 406.02,
+          "mean": 77.4848,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "total_cost",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 47239,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2218.58",
+            "1674.4",
+            "2386.02"
+          ],
+          "min": 13.71,
+          "max": 65468.7,
+          "mean": 1560.276,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      ]
+    },
+    "sales": {
+      "file_name": "sales.csv",
+      "file_size_bytes": 65333938,
+      "sha256": "3245503ec867fa62130165c2050ddd8d5b157218b91aa4b4557efab60617c546",
+      "row_count": 1022346,
+      "column_count": 9,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "transaction_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 613027,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "TXN000001",
+            "TXN000002",
+            "TXN000002"
+          ]
+        },
+        {
+          "name": "transaction_date",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 730,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2025-01-01",
+            "2025-01-01",
+            "2025-01-01"
+          ],
+          "date_min": "2025-01-01T00:00:00",
+          "date_max": "2026-12-31T00:00:00",
+          "invalid_date_count": 0
+        },
+        {
+          "name": "branch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "BR001",
+            "BR001",
+            "BR001"
+          ]
+        },
+        {
+          "name": "medicine_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 500,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "MED254",
+            "MED466",
+            "MED075"
+          ]
+        },
+        {
+          "name": "batch_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 35315,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "BAT000254",
+            "BAT000466",
+            "BAT000075"
+          ]
+        },
+        {
+          "name": "quantity",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "2",
+            "1",
+            "2"
+          ],
+          "min": 1.0,
+          "max": 9.0,
+          "mean": 1.5478,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "unit_selling_price",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 8886,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "98.73",
+            "31.47",
+            "37.15"
+          ],
+          "min": 7.01,
+          "max": 493.08,
+          "mean": 98.4226,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        {
+          "name": "discount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 6903,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "29.62",
+            "0.0",
+            "0.0"
+          ],
+          "min": 0.0,
+          "max": 423.05,
+          "mean": 1.8725,
+          "negative_count": 0,
+          "zero_count": 899793
+        },
+        {
+          "name": "total_amount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 36895,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "167.84",
+            "31.47",
+            "74.3"
+          ],
+          "min": 5.98,
+          "max": 3760.4,
+          "mean": 155.7254,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      ]
+    },
+    "suppliers": {
+      "file_name": "suppliers.csv",
+      "file_size_bytes": 1157,
+      "sha256": "e862e47ffdb0cc3444a461d4bb734ea1832fdc4d616da57afc58a8bdad576b6b",
+      "row_count": 30,
+      "column_count": 3,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "completeness_pct": 100.0,
+      "columns": [
+        {
+          "name": "supplier_id",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 30,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "SUP001",
+            "SUP002",
+            "SUP003"
+          ]
+        },
+        {
+          "name": "supplier_name",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 30,
+          "is_unique_non_null": true,
+          "sample_values": [
+            "Sai Pharma Distributors",
+            "Shree Ganesh Medico",
+            "Konkan Healthcare Traders"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "is_unique_non_null": false,
+          "sample_values": [
+            "Mumbai",
+            "Mumbai",
+            "Thane"
+          ]
+        }
+      ]
+    }
+  }
+}
