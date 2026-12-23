@@ -1,0 +1,48 @@
+{
+  "last_updated_utc": "2026-12-22T17:46:02.518525+00:00",
+  "total_tracked_files": 7,
+  "files": {
+    "f30bebb1c3db7fdb41ab52d0509cd0a9e5d77bd45ea1e221c58b29fcc4996bc9": {
+      "file_name": "categories.csv",
+      "file_size_bytes": 228,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "86b3a16b7c4133ec9e95feced758f67c4c7cd2f06ac1e685ee99843462579641": {
+      "file_name": "branches.csv",
+      "file_size_bytes": 212,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "e862e47ffdb0cc3444a461d4bb734ea1832fdc4d616da57afc58a8bdad576b6b": {
+      "file_name": "suppliers.csv",
+      "file_size_bytes": 1157,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "bb5ca8b12ad3338cda7df3835ee675e97b2ddba0b8bedcb76d4579b50e597030": {
+      "file_name": "medicines.csv",
+      "file_size_bytes": 47525,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "a00908c5f361417d27d39ebd92aaf9ddf1f77b0784289b1a60c637d5844998e8": {
+      "file_name": "batches.csv",
+      "file_size_bytes": 1963024,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "e0edec8e34c0979d25581b2804139974a1318de78d2c48a45fec13c9c68ba599": {
+      "file_name": "purchases.csv",
+      "file_size_bytes": 5381125,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    },
+    "3245503ec867fa62130165c2050ddd8d5b157218b91aa4b4557efab60617c546": {
+      "file_name": "sales.csv",
+      "file_size_bytes": 65333938,
+      "run_id": "20261222T174544Z",
+      "imported_at_utc": "2026-12-22T17:46:02.518525+00:00"
+    }
+  }
+}

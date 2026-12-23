@@ -1,0 +1,201 @@
+{
+  "run_id": "20261222T174544Z",
+  "started_at_utc": "2026-12-22T17:45:44.913929+00:00",
+  "last_successful_import_utc": "2026-12-22T17:46:02.515005+00:00",
+  "duration_seconds": 17.6,
+  "data_source": "SujalTiwari1/medstock v1.0 (Synthetic)",
+  "is_synthetic_data": true,
+  "currency": "INR",
+  "overall": {
+    "total_records": 1138731,
+    "valid_records": 1138731,
+    "invalid_records": 0,
+    "duplicate_records": 0,
+    "missing_values": 0,
+    "outliers_flagged": 129418,
+    "data_completeness_pct": 100.0,
+    "data_validity_pct": 100.0
+  },
+  "inventory_reconciliation": {
+    "as_of_date": "2026-12-31",
+    "branch_batch_records": 80363,
+    "total_purchased_units": 1631425,
+    "total_sold_units": 1582353,
+    "total_expired_write_off_units": 3599,
+    "total_closing_stock_units": 45473,
+    "total_closing_stock_value_inr": 3642946.2,
+    "total_expired_write_off_value_inr": 288921.86,
+    "expired_write_off_lot_branches": 829,
+    "live_positive_stock_lot_branches": 5500,
+    "negative_stock_events": 0,
+    "orphan_sale_without_purchase": 0,
+    "post_expiry_sale_events": 0,
+    "batch_qty_mismatches": 0,
+    "conservation_diff": 0,
+    "reconciliation_passed": true
+  },
+  "tables": {
+    "categories": {
+      "table_name": "categories",
+      "total_records": 10,
+      "valid_records": 10,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {},
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [],
+      "schema_warnings": [],
+      "source_file": "categories.csv",
+      "sha256": "f30bebb1c3db7fdb41ab52d0509cd0a9e5d77bd45ea1e221c58b29fcc4996bc9"
+    },
+    "branches": {
+      "table_name": "branches",
+      "total_records": 5,
+      "valid_records": 5,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {},
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [],
+      "schema_warnings": [],
+      "source_file": "branches.csv",
+      "sha256": "86b3a16b7c4133ec9e95feced758f67c4c7cd2f06ac1e685ee99843462579641"
+    },
+    "suppliers": {
+      "table_name": "suppliers",
+      "total_records": 30,
+      "valid_records": 30,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {},
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [],
+      "schema_warnings": [],
+      "source_file": "suppliers.csv",
+      "sha256": "e862e47ffdb0cc3444a461d4bb734ea1832fdc4d616da57afc58a8bdad576b6b"
+    },
+    "medicines": {
+      "table_name": "medicines",
+      "total_records": 500,
+      "valid_records": 500,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {
+        "base_price": 14
+      },
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [
+        "Excluded generator-only column 'demand_profile' from processed table to prevent analytics/ML leakage.",
+        "Standardized 'medicine_name' whitespace/dosage units (0 changed) and added 'medicine_name_norm'.",
+        "Standardized 'base_price' to numeric INR (float64).",
+        "Flagged 14 IQR outliers in 'base_price' (bounds [-107.7562, 303.8737]) \u2014 retained without deletion."
+      ],
+      "schema_warnings": [],
+      "source_file": "medicines.csv",
+      "sha256": "bb5ca8b12ad3338cda7df3835ee675e97b2ddba0b8bedcb76d4579b50e597030"
+    },
+    "batches": {
+      "table_name": "batches",
+      "total_records": 35477,
+      "valid_records": 35477,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {
+        "initial_quantity": 3990,
+        "purchase_price": 984
+      },
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [
+        "Standardized 'purchase_price' to numeric INR (float64).",
+        "Flagged 3,990 IQR outliers in 'initial_quantity' (bounds [-23.0, 89.0]) \u2014 retained without deletion.",
+        "Flagged 984 IQR outliers in 'purchase_price' (bounds [-74.78, 211.78]) \u2014 retained without deletion.",
+        "Computed derived column 'shelf_life_days' on valid batches."
+      ],
+      "schema_warnings": [],
+      "source_file": "batches.csv",
+      "sha256": "a00908c5f361417d27d39ebd92aaf9ddf1f77b0784289b1a60c637d5844998e8"
+    },
+    "purchases": {
+      "table_name": "purchases",
+      "total_records": 80363,
+      "valid_records": 80363,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {
+        "quantity": 8305,
+        "total_cost": 8847
+      },
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [
+        "Standardized 'unit_purchase_price' to numeric INR (float64).",
+        "Standardized 'total_cost' to numeric INR (float64).",
+        "Flagged 8,305 IQR outliers in 'quantity' (bounds [-24.5, 51.5]) \u2014 retained without deletion.",
+        "Flagged 8,847 IQR outliers in 'total_cost' (bounds [-1869.4, 3525.32]) \u2014 retained without deletion."
+      ],
+      "schema_warnings": [],
+      "source_file": "purchases.csv",
+      "sha256": "e0edec8e34c0979d25581b2804139974a1318de78d2c48a45fec13c9c68ba599"
+    },
+    "sales": {
+      "table_name": "sales",
+      "total_records": 1022346,
+      "valid_records": 1022346,
+      "invalid_records": 0,
+      "duplicate_exact_records": 0,
+      "duplicate_pk_records": 0,
+      "missing_values_total": 0,
+      "missing_values_by_col": {},
+      "outliers_flagged_by_col": {
+        "quantity": 31466,
+        "total_amount": 75812,
+        "discount": 0
+      },
+      "referential_errors": {},
+      "completeness_pct": 100.0,
+      "validity_pct": 100.0,
+      "cleaning_actions": [
+        "Standardized 'unit_selling_price' to numeric INR (float64).",
+        "Standardized 'discount' to numeric INR (float64).",
+        "Standardized 'total_amount' to numeric INR (float64).",
+        "Flagged 31,466 IQR outliers in 'quantity' (bounds [-0.5, 3.5]) \u2014 retained without deletion.",
+        "Flagged 75,812 IQR outliers in 'total_amount' (bounds [-161.115, 401.165]) \u2014 retained without deletion.",
+        "Computed derived columns 'gross_amount' and 'discount_pct' on valid sales."
+      ],
+      "schema_warnings": [],
+      "source_file": "sales.csv",
+      "sha256": "3245503ec867fa62130165c2050ddd8d5b157218b91aa4b4557efab60617c546"
+    }
+  },
+  "quarantine_directory": null,
+  "output_directory": "C:\\Users\\jayt0\\Desktop\\dataa\\data\\processed"
+}

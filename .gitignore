@@ -34,8 +34,12 @@ desktop.ini
 logs/
 
 # Generated / temporary outputs (preserve folder structure via .gitkeep)
+# Track validated Parquet & JSON reports in data/processed/ (~17 MB) so cloud
+# deployments (e.g. Streamlit Community Cloud) load immediately without ETL spikes.
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/*.parquet
+!data/processed/*.json
 data/rejected/*
 !data/rejected/.gitkeep
 models/*

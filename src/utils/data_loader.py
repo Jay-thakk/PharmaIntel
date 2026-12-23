@@ -32,11 +32,49 @@ class FilterState:
     analysis_date: pd.Timestamp
 
 
+REQUIRED_PROCESSED_FILES: tuple[str, ...] = (
+    "categories.parquet",
+    "branches.parquet",
+    "suppliers.parquet",
+    "medicines.parquet",
+    "batches.parquet",
+    "purchases.parquet",
+    "sales.parquet",
+    "batch_inventory.parquet",
+    "expired_write_offs.parquet",
+    "data_quality_report.json",
+)
+
+
+def _ensure_processed_artifacts(proc_dir: Path, raw_dir: Path) -> None:
+    """Auto-build processed Parquet files from raw CSVs if absent (cloud deploy safety net)."""
+    missing = [name for name in REQUIRED_PROCESSED_FILES if not (proc_dir / name).exists()]
+    if not missing:
+        return
+
+    if raw_dir.exists() and any(raw_dir.glob("*.csv")):
+        from src.preprocessing.etl_pipeline import run_etl
+
+        run_etl(raw_dir=raw_dir, processed_dir=proc_dir, force=True)
+        still_missing = [name for name in REQUIRED_PROCESSED_FILES if not (proc_dir / name).exists()]
+        if not still_missing:
+            return
+        missing = still_missing
+
+    raise FileNotFoundError(
+        f"Missing required processed files in '{proc_dir}': {missing}. "
+        "Ensure data/processed/*.parquet and data_quality_report.json are committed "
+        "or present alongside data/raw/medstock/*.csv, then run "
+        "'python -m src.preprocessing.etl_pipeline --force'."
+    )
+
+
 @st.cache_data(show_spinner="Loading PharmaIntel analytics dataset...")
 def load_processed_bundle(processed_dir_str: str | None = None) -> dict[str, Any]:
     """Load all validated PharmaIntel Parquet tables & metadata once into cache."""
     settings = get_settings()
     proc_dir = Path(processed_dir_str) if processed_dir_str else settings.processed_data_dir
+    _ensure_processed_artifacts(proc_dir, settings.medstock_raw_dir)
 
     categories = pd.read_parquet(proc_dir / "categories.parquet")
     branches = pd.read_parquet(proc_dir / "branches.parquet")
