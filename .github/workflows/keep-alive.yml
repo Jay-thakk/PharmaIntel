@@ -13,5 +13,5 @@ jobs:
       - uses: gpenessot/streamlit-keep-alive@v1
         with:
           app-urls: |
-            https://streamlit.app
+            https://pharmaintel-15.streamlit.app/
             
